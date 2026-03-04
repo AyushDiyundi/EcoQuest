@@ -1,0 +1,10 @@
+<component name="ProjectRunConfigurationManager">
+  <configuration default="false" name="EcoQuest" type="Application" factoryName="Application">
+    <option name="MAIN_CLASS_NAME" value="ecoquest.Launcher" />
+    <module name="ecoquest" />
+    <shortenClasspath name="MANIFEST" />
+    <method v="2">
+      <option name="Make" enabled="true" />
+    </method>
+  </configuration>
+</component>

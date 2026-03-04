@@ -1,0 +1,43 @@
+# ── Build output ──────────────────────────────────────────────────────────────
+# Maven puts all compiled .class files and JARs here — never commit these
+target/
+
+# Maven Shade plugin generates this alongside the fat JAR — not needed in source control
+dependency-reduced-pom.xml
+
+# ── Database ───────────────────────────────────────────────────────────────────
+# The SQLite database is generated at runtime — each player has their own copy
+ecoquest.db
+*.db
+
+# ── IDE files ──────────────────────────────────────────────────────────────────
+# IntelliJ workspace files — personal settings, not part of the project code
+.idea/workspace.xml
+.idea/tasks.xml
+.idea/usage.statistics.xml
+.idea/shelf/
+.idea/httpRequests/
+
+# Eclipse project files
+.classpath
+.project
+.settings/
+
+# VS Code
+.vscode/
+
+# These .idea files ARE useful to commit (project structure, run config, etc.)
+# so we only exclude the personal/generated ones above
+
+# ── Log files ─────────────────────────────────────────────────────────────────
+*.log
+build.log
+run.log
+
+# ── OS files ──────────────────────────────────────────────────────────────────
+# Windows thumbnail cache
+Thumbs.db
+# macOS folder metadata
+.DS_Store
+# Windows folder settings
+desktop.ini
